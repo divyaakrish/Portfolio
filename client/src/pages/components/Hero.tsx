@@ -1,5 +1,5 @@
 import { Menu, X } from "lucide-react";
-import profileImg from "@assets/stock_images/professional_develop_f9113f42.jpg";
+import profileImg from "@assets/IMG_20251213_170938_1766217762447.jpg";
 
 interface HeroProps {
   isMenuOpen: boolean;
