@@ -14,7 +14,7 @@ export function Hero({ isMenuOpen, setIsMenuOpen, scrollToSection }: HeroProps) 
       <header className="fixed top-0 left-0 right-0 z-50 bg-primary/90 backdrop-blur-md border-b border-white/10">
         <div className="container-custom flex justify-between items-center py-4">
           <a href="#" className="text-2xl font-bold font-heading text-accent">
-            DevPortfolio<span className="text-white">.</span>
+            Divya Portfolio<span className="text-white"></span>
           </a>
 
           {/* Desktop Nav */}
@@ -65,7 +65,7 @@ export function Hero({ isMenuOpen, setIsMenuOpen, scrollToSection }: HeroProps) 
               Available for hire
             </div>
             <h1 className="text-4xl md:text-6xl font-bold leading-tight">
-              Hi, I'm <span className="text-accent">Alex Dev</span>
+              Hi, I'm <span className="text-accent">Divya Sasikumar</span>
             </h1>
             <h2 className="text-2xl md:text-3xl text-text-muted font-normal">
               Full Stack Developer
