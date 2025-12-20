@@ -21,8 +21,8 @@ export function Contact() {
           <div className="space-y-8">
             <h3 className="text-2xl font-bold text-white">Let's Talk</h3>
             <p className="text-text-muted">
-              I'm currently looking for new opportunities. Whether you have a question or just want to say hi, 
-              my inbox is always open. I'll try my best to get back to you!
+              I'm currently looking for new opportunities. Whether you have a question or just want to say Hello, 
+              my inbox is always open.
             </p>
             
             <div className="space-y-4">
@@ -30,19 +30,19 @@ export function Contact() {
                 <div className="w-10 h-10 bg-white/5 rounded-full flex items-center justify-center text-accent">
                   <Mail size={20} />
                 </div>
-                <span>hello@alexdev.com</span>
+                <span>divyasasikumarr@gmail.com</span>
               </a>
               <a href="#" className="flex items-center gap-4 text-text-muted hover:text-accent transition-colors">
                 <div className="w-10 h-10 bg-white/5 rounded-full flex items-center justify-center text-accent">
                   <Linkedin size={20} />
                 </div>
-                <span>linkedin.com/in/alexdev</span>
+                <span>linkedin.com/in/divyasasikumar31</span>
               </a>
               <a href="#" className="flex items-center gap-4 text-text-muted hover:text-accent transition-colors">
                 <div className="w-10 h-10 bg-white/5 rounded-full flex items-center justify-center text-accent">
                   <Github size={20} />
                 </div>
-                <span>github.com/alexdev</span>
+                <span>github.com/divyaakrish</span>
               </a>
             </div>
           </div>
@@ -54,7 +54,7 @@ export function Contact() {
                 type="text" 
                 id="name" 
                 className="w-full bg-secondary border border-white/10 rounded-lg p-3 text-white focus:outline-none focus:border-accent transition-colors"
-                placeholder="John Doe"
+                placeholder="Enter Name"
                 required
               />
             </div>
@@ -64,7 +64,7 @@ export function Contact() {
                 type="email" 
                 id="email" 
                 className="w-full bg-secondary border border-white/10 rounded-lg p-3 text-white focus:outline-none focus:border-accent transition-colors"
-                placeholder="john@example.com"
+                placeholder="xyz@example.com"
                 required
               />
             </div>

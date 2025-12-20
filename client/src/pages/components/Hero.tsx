@@ -68,11 +68,11 @@ export function Hero({ isMenuOpen, setIsMenuOpen, scrollToSection }: HeroProps) 
               Hi, I'm <span className="text-accent">Divya Sasikumar</span>
             </h1>
             <h2 className="text-2xl md:text-3xl text-text-muted font-normal">
-              Full Stack Developer
+              Aspiring Full Stack Developer
             </h2>
             <p className="text-lg text-text-muted max-w-lg">
-              I build accessible, pixel-perfect, and performant web applications. 
-              Turning complex problems into elegant solutions through code.
+              Passionate about building clean, responsive interfaces
+              and continuously improving my development skills.
             </p>
             <div className="flex gap-4 pt-4">
               <a 

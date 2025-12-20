@@ -5,16 +5,18 @@ export function About() {
         <h2 className="text-center text-3xl md:text-4xl mb-12">About <span className="text-accent">Me</span></h2>
         <div className="max-w-3xl mx-auto text-center space-y-6">
           <p className="text-lg">
-            I am a passionate Full Stack Developer with a strong foundation in building scalable web applications. 
-            Currently a final year Computer Science student, I have spent the last 3 years honing my skills in both frontend and backend technologies.
+            I am a final-year engineering student with a strong interest in web development.
+            I enjoy building responsive, user-friendly web applications and continuously improving my technical skills.
+
           </p>
           <p className="text-lg">
-            My journey started with simple HTML pages and has evolved into building complex RESTful APIs and interactive React interfaces. 
-            I enjoy solving algorithmic challenges and optimizing code for performance.
+            I have hands-on experience with HTML, CSS, JavaScript, and React through academic and personal projects.
+            I am familiar with version control using Git and GitHub and have a basic understanding of backend concepts.
+
           </p>
           <p className="text-lg">
-            <strong>Objective:</strong> To leverage my technical skills in a challenging role where I can contribute to innovative products 
-            while continuing to learn and grow as a developer.
+            <strong>Objective:</strong> To secure an internship or entry-level developer role where I can apply my web development skills,
+            gain real-world experience, and grow as a software professional.
           </p>
         </div>
       </div>
