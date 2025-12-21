@@ -18,7 +18,7 @@ export function Projects() {
             </div>
             <div className="p-6">
               <h3 className="text-2xl font-bold mb-2 text-white group-hover:text-accent transition-colors">Smart Task Management System</h3>
-              <p className="mb-4 text-sm line-clamp-2">A browser-based code editor with real-time collaboration features and syntax highlighting for multiple languages.</p>
+              <p className="mb-4 text-sm">A browser-based code editor with real-time collaboration features and syntax highlighting for multiple languages.</p>
               <div className="flex flex-wrap gap-2 mb-6">
                 <span className="text-xs px-2 py-1 bg-secondary rounded text-accent">HTML</span>
                 <span className="text-xs px-2 py-1 bg-secondary rounded text-accent">CSS</span>
@@ -38,7 +38,7 @@ export function Projects() {
             </div>
             <div className="p-6">
               <h3 className="text-2xl font-bold mb-2 text-white group-hover:text-accent transition-colors">Analytics Dashboard</h3>
-              <p className="mb-4 text-sm line-clamp-2">Comprehensive data visualization dashboard for tracking sales, user engagement, and performance metrics.</p>
+              <p className="mb-4 text-sm">Comprehensive data visualization dashboard for tracking sales, user engagement, and performance metrics.</p>
               <div className="flex flex-wrap gap-2 mb-6">
                 <span className="text-xs px-2 py-1 bg-secondary rounded text-accent">Next.js</span>
                 <span className="text-xs px-2 py-1 bg-secondary rounded text-accent">D3.js</span>
@@ -58,7 +58,7 @@ export function Projects() {
             </div>
             <div className="p-6">
               <h3 className="text-2xl font-bold mb-2 text-white group-hover:text-accent transition-colors">TaskMaster App</h3>
-              <p className="mb-4 text-sm line-clamp-2">Productivity application with drag-and-drop task management, reminders, and team collaboration spaces.</p>
+              <p className="mb-4 text-sm">Productivity application with drag-and-drop task management, reminders, and team collaboration spaces.</p>
               <div className="flex flex-wrap gap-2 mb-6">
                 <span className="text-xs px-2 py-1 bg-secondary rounded text-accent">React Native</span>
                 <span className="text-xs px-2 py-1 bg-secondary rounded text-accent">Firebase</span>
@@ -78,7 +78,7 @@ export function Projects() {
             </div>
             <div className="p-6">
               <h3 className="text-2xl font-bold mb-2 text-white group-hover:text-accent transition-colors">ShopWave Store</h3>
-              <p className="mb-4 text-sm line-clamp-2">Full-featured e-commerce platform with secure payment integration, inventory management, and admin panel.</p>
+              <p className="mb-4 text-sm">Full-featured e-commerce platform with secure payment integration, inventory management, and admin panel.</p>
               <div className="flex flex-wrap gap-2 mb-6">
                 <span className="text-xs px-2 py-1 bg-secondary rounded text-accent">MERN Stack</span>
                 <span className="text-xs px-2 py-1 bg-secondary rounded text-accent">Stripe</span>
