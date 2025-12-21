@@ -1,5 +1,5 @@
 import { Github, ExternalLink } from "lucide-react";
-import project1Img from "@assets/stock_images/modern_code_editor_s_cb42418b.jpg";
+import project1Img from "@assets/Screenshot_2025-12-21_202922_1766329440013.png";
 import project2Img from "@assets/stock_images/dashboard_ui_design_343eb044.jpg";
 import project3Img from "@assets/stock_images/mobile_app_interface_85754d0e.jpg";
 import project4Img from "@assets/stock_images/ecommerce_website_mo_37f23bbb.jpg";
