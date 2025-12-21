@@ -18,7 +18,7 @@ export function Projects() {
             </div>
             <div className="p-6">
               <h3 className="text-2xl font-bold mb-2 text-white group-hover:text-accent transition-colors">Smart Task Management System</h3>
-              <p className="mb-4 text-sm">A browser-based code editor with real-time collaboration features and syntax highlighting for multiple languages.</p>
+              <p className="mb-4 text-sm">An interactive system that helps users organize, track, and manage their daily tasks efficiently and easily.</p>
               <div className="flex flex-wrap gap-2 mb-6">
                 <span className="text-xs px-2 py-1 bg-secondary rounded text-accent">HTML</span>
                 <span className="text-xs px-2 py-1 bg-secondary rounded text-accent">CSS</span>
@@ -26,7 +26,7 @@ export function Projects() {
               </div>
               <div className="flex gap-4">
                 <a href="#" className="flex items-center gap-1 text-sm font-medium hover:text-accent"><Github size={16}/> GitHub</a>
-                <a href="#" className="flex items-center gap-1 text-sm font-medium hover:text-accent"><ExternalLink size={16}/> Live Demo</a>
+                <a href="https://smarttask.ccbp.tech" target="_blank" rel="noopener noreferrer" className="flex items-center gap-1 text-sm font-medium hover:text-accent"><ExternalLink size={16}/> Live Demo</a>
               </div>
             </div>
           </article>
