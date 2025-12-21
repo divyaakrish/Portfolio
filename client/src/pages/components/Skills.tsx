@@ -1,4 +1,4 @@
-import { Code2, Database, Server, Terminal } from "lucide-react";
+import { Code2, Database, Server, Terminal, Compass } from "lucide-react";
 
 export function Skills() {
   return (
@@ -51,10 +51,10 @@ export function Skills() {
           </div>
 
 
-          {/* Tools */}
+          {/* Currently Learning */}
           <div className="bg-secondary p-6 rounded-xl border border-white/5 hover:border-accent/30 transition-colors">
             <div className="w-12 h-12 bg-accent/10 rounded-lg flex items-center justify-center text-accent mb-4">
-              <Terminal size={24} />
+              <Compass size={24} />
             </div>
             <h3 className="text-xl font-bold mb-4 text-white">Currently Learning</h3>
             <ul className="space-y-2 text-text-muted">
