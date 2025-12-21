@@ -20,9 +20,9 @@ export function Projects() {
               <h3 className="text-2xl font-bold mb-2 text-white group-hover:text-accent transition-colors">Smart Task Management System</h3>
               <p className="mb-4 text-sm line-clamp-2">A browser-based code editor with real-time collaboration features and syntax highlighting for multiple languages.</p>
               <div className="flex flex-wrap gap-2 mb-6">
-                <span className="text-xs px-2 py-1 bg-secondary rounded text-accent">React</span>
-                <span className="text-xs px-2 py-1 bg-secondary rounded text-accent">Socket.io</span>
-                <span className="text-xs px-2 py-1 bg-secondary rounded text-accent">Monaco</span>
+                <span className="text-xs px-2 py-1 bg-secondary rounded text-accent">HTML</span>
+                <span className="text-xs px-2 py-1 bg-secondary rounded text-accent">CSS</span>
+                <span className="text-xs px-2 py-1 bg-secondary rounded text-accent">JavaScript</span>
               </div>
               <div className="flex gap-4">
                 <a href="#" className="flex items-center gap-1 text-sm font-medium hover:text-accent"><Github size={16}/> GitHub</a>
