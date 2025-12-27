@@ -25,8 +25,8 @@ export function Projects() {
                 <span className="text-xs px-2 py-1 bg-secondary rounded text-accent">JavaScript</span>
               </div>
               <div className="flex gap-4">
-                <a href="#" className="flex items-center gap-1 text-sm font-medium hover:text-accent"><Github size={16}/> GitHub</a>
-                <a href="https://smarttask.ccbp.tech" target="_blank" rel="noopener noreferrer" className="flex items-center gap-1 text-sm font-medium hover:text-accent"><ExternalLink size={16}/> Live Demo</a>
+                <a href="https://github.com/divyaakrish/smart-ta.git" className="flex items-center gap-1 text-sm font-medium hover:text-accent"><Github size={16}/> GitHub</a>
+                <a href="https://divyaakrish.github.io/smart-ta/" target="_blank" rel="noopener noreferrer" className="flex items-center gap-1 text-sm font-medium hover:text-accent"><ExternalLink size={16}/> Live Demo</a>
               </div>
             </div>
           </article>
