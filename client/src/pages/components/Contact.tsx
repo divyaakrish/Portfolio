@@ -26,19 +26,19 @@ export function Contact() {
             </p>
             
             <div className="space-y-4">
-              <a href="mailto:hello@alexdev.com" className="flex items-center gap-4 text-text-muted hover:text-accent transition-colors">
+              <a href="mailto:divyasasikumarr@gmail.com" className="flex items-center gap-4 text-text-muted hover:text-accent transition-colors">
                 <div className="w-10 h-10 bg-white/5 rounded-full flex items-center justify-center text-accent">
                   <Mail size={20} />
                 </div>
                 <span>divyasasikumarr@gmail.com</span>
               </a>
-              <a href="#" className="flex items-center gap-4 text-text-muted hover:text-accent transition-colors">
+              <a href="https://linkedin.com/in/divyasasikumar31" target="_blank" rel="noopener noreferrer" className="flex items-center gap-4 text-text-muted hover:text-accent transition-colors">
                 <div className="w-10 h-10 bg-white/5 rounded-full flex items-center justify-center text-accent">
                   <Linkedin size={20} />
                 </div>
                 <span>linkedin.com/in/divyasasikumar31</span>
               </a>
-              <a href="#" className="flex items-center gap-4 text-text-muted hover:text-accent transition-colors">
+              <a href="https://github.com/divyaakrish" target="_blank" rel="noopener noreferrer" className="flex items-center gap-4 text-text-muted hover:text-accent transition-colors">
                 <div className="w-10 h-10 bg-white/5 rounded-full flex items-center justify-center text-accent">
                   <Github size={20} />
                 </div>
